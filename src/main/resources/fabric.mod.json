@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "id": "appleskin-geyser",
+  "version": "1.3.1",
+  "name": "AppleSkin for Geyser",
+  "description": "Sends saturation, exhaustion and held food values to Bedrock players for the AppleSkin for Geyser resource pack.",
+  "authors": [
+    "Yousef"
+  ],
+  "license": "GPL-3.0-only",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "yousef.appleskin.AppleSkinGeyser"
+    ]
+  },
+  "mixins": [
+    "appleskin-geyser.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "fabric-api": "*",
+    "minecraft": "~26.4",
+    "geyser-fabric": "*",
+    "bedrock-hud-share": ">=1.2.0"
+  },
+  "jars": [
+    {
+      "file": "META-INF/jars/bedrock-hud-share-1.2.0.jar"
+    }
+  ]
+}

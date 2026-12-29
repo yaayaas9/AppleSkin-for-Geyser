@@ -1,0 +1,29 @@
+{
+ "format_version": 2,
+ "header": {
+  "name": "AppleSkin for Geyser",
+  "description": "Made by Yousef. Shows saturation, exhaustion and food values. Needs the matching server mod. Based on AppleSkin by squeek502.",
+  "uuid": "6b0f4c52-3d5e-4c0b-9a7f-2f1f7a5be9d4",
+  "version": [
+   1,
+   2,
+   0
+  ],
+  "min_engine_version": [
+   1,
+   21,
+   0
+  ]
+ },
+ "modules": [
+  {
+   "type": "resources",
+   "uuid": "c3a1d6fe-7f42-4b4e-8f0d-51be0c9c27ab",
+   "version": [
+    1,
+    2,
+    0
+   ]
+  }
+ ]
+}

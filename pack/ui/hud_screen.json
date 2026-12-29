@@ -1,0 +1,63 @@
+{
+ "namespace": "hud",
+ "centered_gui_elements_at_bottom_middle": {
+  "modifications": [
+   {
+    "array_name": "controls",
+    "operation": "insert_back",
+    "value": [
+     {
+      "appleskin_bar@appleskin.bar": {
+       "offset": [
+        100,
+        -32
+       ],
+       "anchor_from": "bottom_left",
+       "anchor_to": "bottom_left"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ "centered_gui_elements_at_bottom_middle_touch": {
+  "modifications": [
+   {
+    "array_name": "controls",
+    "operation": "insert_back",
+    "value": [
+     {
+      "appleskin_bar@appleskin.bar": {
+       "offset": [
+        120,
+        -32
+       ],
+       "anchor_from": "bottom_left",
+       "anchor_to": "bottom_left"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ "not_centered_gui_elements": {
+  "modifications": [
+   {
+    "array_name": "controls",
+    "operation": "insert_back",
+    "value": [
+     {
+      "appleskin_bar@appleskin.bar": {
+       "offset": [
+        -2,
+        2
+       ],
+       "anchor_from": "top_right",
+       "anchor_to": "top_right"
+      }
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,2022 @@
+{
+ "namespace": "appleskin",
+ "flash_in": {
+  "anim_type": "alpha",
+  "easing": "linear",
+  "duration": 0.4,
+  "from": 0.0,
+  "to": 0.65,
+  "next": "@appleskin.flash_hold"
+ },
+ "flash_hold": {
+  "anim_type": "wait",
+  "duration": 0.4,
+  "next": "@appleskin.flash_out"
+ },
+ "flash_out": {
+  "anim_type": "alpha",
+  "easing": "linear",
+  "duration": 0.4,
+  "from": 0.65,
+  "to": 0.0,
+  "next": "@appleskin.flash_rest"
+ },
+ "flash_rest": {
+  "anim_type": "wait",
+  "duration": 0.4,
+  "next": "@appleskin.flash_in"
+ },
+ "data": {
+  "type": "panel",
+  "size": [
+   0,
+   0
+  ],
+  "bindings": [
+   {
+    "binding_name": "#tip_text",
+    "binding_condition": "always"
+   },
+   {
+    "binding_name": "#tip_text",
+    "binding_name_override": "#preserved_text",
+    "binding_condition": "visibility_changed"
+   },
+   {
+    "binding_type": "view",
+    "source_property_name": "(not (#tip_text = #preserved_text) and not ((#tip_text - $update_string) = #tip_text))",
+    "target_property_name": "#visible"
+   }
+  ]
+ },
+ "icon": {
+  "type": "image",
+  "size": [
+   9,
+   9
+  ],
+  "anchor_from": "top_left",
+  "anchor_to": "top_left",
+  "layer": 3,
+  "bindings": [
+   {
+    "binding_type": "view",
+    "source_control_name": "appleskin_data",
+    "resolve_sibling_scope": true,
+    "source_property_name": "(not ((#preserved_text - $token) = #preserved_text))",
+    "target_property_name": "#visible"
+   }
+  ]
+ },
+ "icon_flash@appleskin.icon": {
+  "alpha": "@appleskin.flash_in",
+  "layer": 4
+ },
+ "bar": {
+  "type": "panel",
+  "size": [
+   81,
+   9
+  ],
+  "$update_string": "geyseropt:cooldown:",
+  "bindings": [
+   {
+    "binding_name": "#show_survival_ui",
+    "binding_name_override": "#visible"
+   }
+  ],
+  "controls": [
+   {
+    "appleskin_data@appleskin.data": {}
+   },
+   {
+    "e01@appleskin.icon": {
+     "$token": "ue01",
+     "texture": "textures/appleskin/exhaustion",
+     "size": [
+      3,
+      9
+     ],
+     "uv": [
+      78,
+      0
+     ],
+     "uv_size": [
+      3,
+      9
+     ],
+     "offset": [
+      78,
+      0
+     ],
+     "alpha": 0.75,
+     "layer": 0
+    }
+   },
+   {
+    "e02@appleskin.icon": {
+     "$token": "ue02",
+     "texture": "textures/appleskin/exhaustion",
+     "size": [
+      6,
+      9
+     ],
+     "uv": [
+      75,
+      0
+     ],
+     "uv_size": [
+      6,
+      9
+     ],
+     "offset": [
+      75,
+      0
+     ],
+     "alpha": 0.75,
+     "layer": 0
+    }
+   },
+   {
+    "e03@appleskin.icon": {
+     "$token": "ue03",
+     "texture": "textures/appleskin/exhaustion",
+     "size": [
+      9,
+      9
+     ],
+     "uv": [
+      72,
+      0
+     ],
+     "uv_size": [
+      9,
+      9
+     ],
+     "offset": [
+      72,
+      0
+     ],
+     "alpha": 0.75,
+     "layer": 0
+    }
+   },
+   {
+    "e04@appleskin.icon": {
+     "$token": "ue04",
+     "texture": "textures/appleskin/exhaustion",
+     "size": [
+      12,
+      9
+     ],
+     "uv": [
+      69,
+      0
+     ],
+     "uv_size": [
+      12,
+      9
+     ],
+     "offset": [
+      69,
+      0
+     ],
+     "alpha": 0.75,
+     "layer": 0
+    }
+   },
+   {
+    "e05@appleskin.icon": {
+     "$token": "ue05",
+     "texture": "textures/appleskin/exhaustion",
+     "size": [
+      15,
+      9
+     ],
+     "uv": [
+      66,
+      0
+     ],
+     "uv_size": [
+      15,
+      9
+     ],
+     "offset": [
+      66,
+      0
+     ],
+     "alpha": 0.75,
+     "layer": 0
+    }
+   },
+   {
+    "e06@appleskin.icon": {
+     "$token": "ue06",
+     "texture": "textures/appleskin/exhaustion",
+     "size": [
+      18,
+      9
+     ],
+     "uv": [
+      63,
+      0
+     ],
+     "uv_size": [
+      18,
+      9
+     ],
+     "offset": [
+      63,
+      0
+     ],
+     "alpha": 0.75,
+     "layer": 0
+    }
+   },
+   {
+    "e07@appleskin.icon": {
+     "$token": "ue07",
+     "texture": "textures/appleskin/exhaustion",
+     "size": [
+      21,
+      9
+     ],
+     "uv": [
+      60,
+      0
+     ],
+     "uv_size": [
+      21,
+      9
+     ],
+     "offset": [
+      60,
+      0
+     ],
+     "alpha": 0.75,
+     "layer": 0
+    }
+   },
+   {
+    "e08@appleskin.icon": {
+     "$token": "ue08",
+     "texture": "textures/appleskin/exhaustion",
+     "size": [
+      24,
+      9
+     ],
+     "uv": [
+      57,
+      0
+     ],
+     "uv_size": [
+      24,
+      9
+     ],
+     "offset": [
+      57,
+      0
+     ],
+     "alpha": 0.75,
+     "layer": 0
+    }
+   },
+   {
+    "e09@appleskin.icon": {
+     "$token": "ue09",
+     "texture": "textures/appleskin/exhaustion",
+     "size": [
+      27,
+      9
+     ],
+     "uv": [
+      54,
+      0
+     ],
+     "uv_size": [
+      27,
+      9
+     ],
+     "offset": [
+      54,
+      0
+     ],
+     "alpha": 0.75,
+     "layer": 0
+    }
+   },
+   {
+    "e10@appleskin.icon": {
+     "$token": "ue10",
+     "texture": "textures/appleskin/exhaustion",
+     "size": [
+      30,
+      9
+     ],
+     "uv": [
+      51,
+      0
+     ],
+     "uv_size": [
+      30,
+      9
+     ],
+     "offset": [
+      51,
+      0
+     ],
+     "alpha": 0.75,
+     "layer": 0
+    }
+   },
+   {
+    "e11@appleskin.icon": {
+     "$token": "ue11",
+     "texture": "textures/appleskin/exhaustion",
+     "size": [
+      33,
+      9
+     ],
+     "uv": [
+      48,
+      0
+     ],
+     "uv_size": [
+      33,
+      9
+     ],
+     "offset": [
+      48,
+      0
+     ],
+     "alpha": 0.75,
+     "layer": 0
+    }
+   },
+   {
+    "e12@appleskin.icon": {
+     "$token": "ue12",
+     "texture": "textures/appleskin/exhaustion",
+     "size": [
+      36,
+      9
+     ],
+     "uv": [
+      45,
+      0
+     ],
+     "uv_size": [
+      36,
+      9
+     ],
+     "offset": [
+      45,
+      0
+     ],
+     "alpha": 0.75,
+     "layer": 0
+    }
+   },
+   {
+    "e13@appleskin.icon": {
+     "$token": "ue13",
+     "texture": "textures/appleskin/exhaustion",
+     "size": [
+      39,
+      9
+     ],
+     "uv": [
+      42,
+      0
+     ],
+     "uv_size": [
+      39,
+      9
+     ],
+     "offset": [
+      42,
+      0
+     ],
+     "alpha": 0.75,
+     "layer": 0
+    }
+   },
+   {
+    "e14@appleskin.icon": {
+     "$token": "ue14",
+     "texture": "textures/appleskin/exhaustion",
+     "size": [
+      42,
+      9
+     ],
+     "uv": [
+      39,
+      0
+     ],
+     "uv_size": [
+      42,
+      9
+     ],
+     "offset": [
+      39,
+      0
+     ],
+     "alpha": 0.75,
+     "layer": 0
+    }
+   },
+   {
+    "e15@appleskin.icon": {
+     "$token": "ue15",
+     "texture": "textures/appleskin/exhaustion",
+     "size": [
+      45,
+      9
+     ],
+     "uv": [
+      36,
+      0
+     ],
+     "uv_size": [
+      45,
+      9
+     ],
+     "offset": [
+      36,
+      0
+     ],
+     "alpha": 0.75,
+     "layer": 0
+    }
+   },
+   {
+    "e16@appleskin.icon": {
+     "$token": "ue16",
+     "texture": "textures/appleskin/exhaustion",
+     "size": [
+      48,
+      9
+     ],
+     "uv": [
+      33,
+      0
+     ],
+     "uv_size": [
+      48,
+      9
+     ],
+     "offset": [
+      33,
+      0
+     ],
+     "alpha": 0.75,
+     "layer": 0
+    }
+   },
+   {
+    "e17@appleskin.icon": {
+     "$token": "ue17",
+     "texture": "textures/appleskin/exhaustion",
+     "size": [
+      51,
+      9
+     ],
+     "uv": [
+      30,
+      0
+     ],
+     "uv_size": [
+      51,
+      9
+     ],
+     "offset": [
+      30,
+      0
+     ],
+     "alpha": 0.75,
+     "layer": 0
+    }
+   },
+   {
+    "e18@appleskin.icon": {
+     "$token": "ue18",
+     "texture": "textures/appleskin/exhaustion",
+     "size": [
+      54,
+      9
+     ],
+     "uv": [
+      27,
+      0
+     ],
+     "uv_size": [
+      54,
+      9
+     ],
+     "offset": [
+      27,
+      0
+     ],
+     "alpha": 0.75,
+     "layer": 0
+    }
+   },
+   {
+    "e19@appleskin.icon": {
+     "$token": "ue19",
+     "texture": "textures/appleskin/exhaustion",
+     "size": [
+      57,
+      9
+     ],
+     "uv": [
+      24,
+      0
+     ],
+     "uv_size": [
+      57,
+      9
+     ],
+     "offset": [
+      24,
+      0
+     ],
+     "alpha": 0.75,
+     "layer": 0
+    }
+   },
+   {
+    "e20@appleskin.icon": {
+     "$token": "ue20",
+     "texture": "textures/appleskin/exhaustion",
+     "size": [
+      60,
+      9
+     ],
+     "uv": [
+      21,
+      0
+     ],
+     "uv_size": [
+      60,
+      9
+     ],
+     "offset": [
+      21,
+      0
+     ],
+     "alpha": 0.75,
+     "layer": 0
+    }
+   },
+   {
+    "e21@appleskin.icon": {
+     "$token": "ue21",
+     "texture": "textures/appleskin/exhaustion",
+     "size": [
+      63,
+      9
+     ],
+     "uv": [
+      18,
+      0
+     ],
+     "uv_size": [
+      63,
+      9
+     ],
+     "offset": [
+      18,
+      0
+     ],
+     "alpha": 0.75,
+     "layer": 0
+    }
+   },
+   {
+    "e22@appleskin.icon": {
+     "$token": "ue22",
+     "texture": "textures/appleskin/exhaustion",
+     "size": [
+      66,
+      9
+     ],
+     "uv": [
+      15,
+      0
+     ],
+     "uv_size": [
+      66,
+      9
+     ],
+     "offset": [
+      15,
+      0
+     ],
+     "alpha": 0.75,
+     "layer": 0
+    }
+   },
+   {
+    "e23@appleskin.icon": {
+     "$token": "ue23",
+     "texture": "textures/appleskin/exhaustion",
+     "size": [
+      69,
+      9
+     ],
+     "uv": [
+      12,
+      0
+     ],
+     "uv_size": [
+      69,
+      9
+     ],
+     "offset": [
+      12,
+      0
+     ],
+     "alpha": 0.75,
+     "layer": 0
+    }
+   },
+   {
+    "e24@appleskin.icon": {
+     "$token": "ue24",
+     "texture": "textures/appleskin/exhaustion",
+     "size": [
+      72,
+      9
+     ],
+     "uv": [
+      9,
+      0
+     ],
+     "uv_size": [
+      72,
+      9
+     ],
+     "offset": [
+      9,
+      0
+     ],
+     "alpha": 0.75,
+     "layer": 0
+    }
+   },
+   {
+    "e25@appleskin.icon": {
+     "$token": "ue25",
+     "texture": "textures/appleskin/exhaustion",
+     "size": [
+      75,
+      9
+     ],
+     "uv": [
+      6,
+      0
+     ],
+     "uv_size": [
+      75,
+      9
+     ],
+     "offset": [
+      6,
+      0
+     ],
+     "alpha": 0.75,
+     "layer": 0
+    }
+   },
+   {
+    "e26@appleskin.icon": {
+     "$token": "ue26",
+     "texture": "textures/appleskin/exhaustion",
+     "size": [
+      78,
+      9
+     ],
+     "uv": [
+      3,
+      0
+     ],
+     "uv_size": [
+      78,
+      9
+     ],
+     "offset": [
+      3,
+      0
+     ],
+     "alpha": 0.75,
+     "layer": 0
+    }
+   },
+   {
+    "e27@appleskin.icon": {
+     "$token": "ue27",
+     "texture": "textures/appleskin/exhaustion",
+     "size": [
+      81,
+      9
+     ],
+     "uv": [
+      0,
+      0
+     ],
+     "uv_size": [
+      81,
+      9
+     ],
+     "offset": [
+      0,
+      0
+     ],
+     "alpha": 0.75,
+     "layer": 0
+    }
+   },
+   {
+    "sA0@appleskin.icon": {
+     "$token": "usA0",
+     "texture": "textures/appleskin/saturation_0",
+     "offset": [
+      72,
+      0
+     ]
+    }
+   },
+   {
+    "sA1@appleskin.icon": {
+     "$token": "usA1",
+     "texture": "textures/appleskin/saturation_1",
+     "offset": [
+      72,
+      0
+     ]
+    }
+   },
+   {
+    "sA2@appleskin.icon": {
+     "$token": "usA2",
+     "texture": "textures/appleskin/saturation_2",
+     "offset": [
+      72,
+      0
+     ]
+    }
+   },
+   {
+    "sA3@appleskin.icon": {
+     "$token": "usA3",
+     "texture": "textures/appleskin/saturation_3",
+     "offset": [
+      72,
+      0
+     ]
+    }
+   },
+   {
+    "pA0@appleskin.icon_flash": {
+     "$token": "upA0",
+     "texture": "textures/appleskin/saturation_0",
+     "offset": [
+      72,
+      0
+     ],
+     "layer": 5
+    }
+   },
+   {
+    "pA1@appleskin.icon_flash": {
+     "$token": "upA1",
+     "texture": "textures/appleskin/saturation_1",
+     "offset": [
+      72,
+      0
+     ],
+     "layer": 5
+    }
+   },
+   {
+    "pA2@appleskin.icon_flash": {
+     "$token": "upA2",
+     "texture": "textures/appleskin/saturation_2",
+     "offset": [
+      72,
+      0
+     ],
+     "layer": 5
+    }
+   },
+   {
+    "pA3@appleskin.icon_flash": {
+     "$token": "upA3",
+     "texture": "textures/appleskin/saturation_3",
+     "offset": [
+      72,
+      0
+     ],
+     "layer": 5
+    }
+   },
+   {
+    "fA0@appleskin.icon_flash": {
+     "$token": "ufA0",
+     "texture": "textures/ui/hunger_half",
+     "offset": [
+      72,
+      0
+     ],
+     "layer": 2
+    }
+   },
+   {
+    "rA0@appleskin.icon_flash": {
+     "$token": "urA0",
+     "texture": "textures/ui/hunger_effect_half",
+     "offset": [
+      72,
+      0
+     ],
+     "layer": 2
+    }
+   },
+   {
+    "fA1@appleskin.icon_flash": {
+     "$token": "ufA1",
+     "texture": "textures/ui/hunger_full",
+     "offset": [
+      72,
+      0
+     ],
+     "layer": 2
+    }
+   },
+   {
+    "rA1@appleskin.icon_flash": {
+     "$token": "urA1",
+     "texture": "textures/ui/hunger_effect_full",
+     "offset": [
+      72,
+      0
+     ],
+     "layer": 2
+    }
+   },
+   {
+    "sB0@appleskin.icon": {
+     "$token": "usB0",
+     "texture": "textures/appleskin/saturation_0",
+     "offset": [
+      64,
+      0
+     ]
+    }
+   },
+   {
+    "sB1@appleskin.icon": {
+     "$token": "usB1",
+     "texture": "textures/appleskin/saturation_1",
+     "offset": [
+      64,
+      0
+     ]
+    }
+   },
+   {
+    "sB2@appleskin.icon": {
+     "$token": "usB2",
+     "texture": "textures/appleskin/saturation_2",
+     "offset": [
+      64,
+      0
+     ]
+    }
+   },
+   {
+    "sB3@appleskin.icon": {
+     "$token": "usB3",
+     "texture": "textures/appleskin/saturation_3",
+     "offset": [
+      64,
+      0
+     ]
+    }
+   },
+   {
+    "pB0@appleskin.icon_flash": {
+     "$token": "upB0",
+     "texture": "textures/appleskin/saturation_0",
+     "offset": [
+      64,
+      0
+     ],
+     "layer": 5
+    }
+   },
+   {
+    "pB1@appleskin.icon_flash": {
+     "$token": "upB1",
+     "texture": "textures/appleskin/saturation_1",
+     "offset": [
+      64,
+      0
+     ],
+     "layer": 5
+    }
+   },
+   {
+    "pB2@appleskin.icon_flash": {
+     "$token": "upB2",
+     "texture": "textures/appleskin/saturation_2",
+     "offset": [
+      64,
+      0
+     ],
+     "layer": 5
+    }
+   },
+   {
+    "pB3@appleskin.icon_flash": {
+     "$token": "upB3",
+     "texture": "textures/appleskin/saturation_3",
+     "offset": [
+      64,
+      0
+     ],
+     "layer": 5
+    }
+   },
+   {
+    "fB0@appleskin.icon_flash": {
+     "$token": "ufB0",
+     "texture": "textures/ui/hunger_half",
+     "offset": [
+      64,
+      0
+     ],
+     "layer": 2
+    }
+   },
+   {
+    "rB0@appleskin.icon_flash": {
+     "$token": "urB0",
+     "texture": "textures/ui/hunger_effect_half",
+     "offset": [
+      64,
+      0
+     ],
+     "layer": 2
+    }
+   },
+   {
+    "fB1@appleskin.icon_flash": {
+     "$token": "ufB1",
+     "texture": "textures/ui/hunger_full",
+     "offset": [
+      64,
+      0
+     ],
+     "layer": 2
+    }
+   },
+   {
+    "rB1@appleskin.icon_flash": {
+     "$token": "urB1",
+     "texture": "textures/ui/hunger_effect_full",
+     "offset": [
+      64,
+      0
+     ],
+     "layer": 2
+    }
+   },
+   {
+    "sC0@appleskin.icon": {
+     "$token": "usC0",
+     "texture": "textures/appleskin/saturation_0",
+     "offset": [
+      56,
+      0
+     ]
+    }
+   },
+   {
+    "sC1@appleskin.icon": {
+     "$token": "usC1",
+     "texture": "textures/appleskin/saturation_1",
+     "offset": [
+      56,
+      0
+     ]
+    }
+   },
+   {
+    "sC2@appleskin.icon": {
+     "$token": "usC2",
+     "texture": "textures/appleskin/saturation_2",
+     "offset": [
+      56,
+      0
+     ]
+    }
+   },
+   {
+    "sC3@appleskin.icon": {
+     "$token": "usC3",
+     "texture": "textures/appleskin/saturation_3",
+     "offset": [
+      56,
+      0
+     ]
+    }
+   },
+   {
+    "pC0@appleskin.icon_flash": {
+     "$token": "upC0",
+     "texture": "textures/appleskin/saturation_0",
+     "offset": [
+      56,
+      0
+     ],
+     "layer": 5
+    }
+   },
+   {
+    "pC1@appleskin.icon_flash": {
+     "$token": "upC1",
+     "texture": "textures/appleskin/saturation_1",
+     "offset": [
+      56,
+      0
+     ],
+     "layer": 5
+    }
+   },
+   {
+    "pC2@appleskin.icon_flash": {
+     "$token": "upC2",
+     "texture": "textures/appleskin/saturation_2",
+     "offset": [
+      56,
+      0
+     ],
+     "layer": 5
+    }
+   },
+   {
+    "pC3@appleskin.icon_flash": {
+     "$token": "upC3",
+     "texture": "textures/appleskin/saturation_3",
+     "offset": [
+      56,
+      0
+     ],
+     "layer": 5
+    }
+   },
+   {
+    "fC0@appleskin.icon_flash": {
+     "$token": "ufC0",
+     "texture": "textures/ui/hunger_half",
+     "offset": [
+      56,
+      0
+     ],
+     "layer": 2
+    }
+   },
+   {
+    "rC0@appleskin.icon_flash": {
+     "$token": "urC0",
+     "texture": "textures/ui/hunger_effect_half",
+     "offset": [
+      56,
+      0
+     ],
+     "layer": 2
+    }
+   },
+   {
+    "fC1@appleskin.icon_flash": {
+     "$token": "ufC1",
+     "texture": "textures/ui/hunger_full",
+     "offset": [
+      56,
+      0
+     ],
+     "layer": 2
+    }
+   },
+   {
+    "rC1@appleskin.icon_flash": {
+     "$token": "urC1",
+     "texture": "textures/ui/hunger_effect_full",
+     "offset": [
+      56,
+      0
+     ],
+     "layer": 2
+    }
+   },
+   {
+    "sD0@appleskin.icon": {
+     "$token": "usD0",
+     "texture": "textures/appleskin/saturation_0",
+     "offset": [
+      48,
+      0
+     ]
+    }
+   },
+   {
+    "sD1@appleskin.icon": {
+     "$token": "usD1",
+     "texture": "textures/appleskin/saturation_1",
+     "offset": [
+      48,
+      0
+     ]
+    }
+   },
+   {
+    "sD2@appleskin.icon": {
+     "$token": "usD2",
+     "texture": "textures/appleskin/saturation_2",
+     "offset": [
+      48,
+      0
+     ]
+    }
+   },
+   {
+    "sD3@appleskin.icon": {
+     "$token": "usD3",
+     "texture": "textures/appleskin/saturation_3",
+     "offset": [
+      48,
+      0
+     ]
+    }
+   },
+   {
+    "pD0@appleskin.icon_flash": {
+     "$token": "upD0",
+     "texture": "textures/appleskin/saturation_0",
+     "offset": [
+      48,
+      0
+     ],
+     "layer": 5
+    }
+   },
+   {
+    "pD1@appleskin.icon_flash": {
+     "$token": "upD1",
+     "texture": "textures/appleskin/saturation_1",
+     "offset": [
+      48,
+      0
+     ],
+     "layer": 5
+    }
+   },
+   {
+    "pD2@appleskin.icon_flash": {
+     "$token": "upD2",
+     "texture": "textures/appleskin/saturation_2",
+     "offset": [
+      48,
+      0
+     ],
+     "layer": 5
+    }
+   },
+   {
+    "pD3@appleskin.icon_flash": {
+     "$token": "upD3",
+     "texture": "textures/appleskin/saturation_3",
+     "offset": [
+      48,
+      0
+     ],
+     "layer": 5
+    }
+   },
+   {
+    "fD0@appleskin.icon_flash": {
+     "$token": "ufD0",
+     "texture": "textures/ui/hunger_half",
+     "offset": [
+      48,
+      0
+     ],
+     "layer": 2
+    }
+   },
+   {
+    "rD0@appleskin.icon_flash": {
+     "$token": "urD0",
+     "texture": "textures/ui/hunger_effect_half",
+     "offset": [
+      48,
+      0
+     ],
+     "layer": 2
+    }
+   },
+   {
+    "fD1@appleskin.icon_flash": {
+     "$token": "ufD1",
+     "texture": "textures/ui/hunger_full",
+     "offset": [
+      48,
+      0
+     ],
+     "layer": 2
+    }
+   },
+   {
+    "rD1@appleskin.icon_flash": {
+     "$token": "urD1",
+     "texture": "textures/ui/hunger_effect_full",
+     "offset": [
+      48,
+      0
+     ],
+     "layer": 2
+    }
+   },
+   {
+    "sE0@appleskin.icon": {
+     "$token": "usE0",
+     "texture": "textures/appleskin/saturation_0",
+     "offset": [
+      40,
+      0
+     ]
+    }
+   },
+   {
+    "sE1@appleskin.icon": {
+     "$token": "usE1",
+     "texture": "textures/appleskin/saturation_1",
+     "offset": [
+      40,
+      0
+     ]
+    }
+   },
+   {
+    "sE2@appleskin.icon": {
+     "$token": "usE2",
+     "texture": "textures/appleskin/saturation_2",
+     "offset": [
+      40,
+      0
+     ]
+    }
+   },
+   {
+    "sE3@appleskin.icon": {
+     "$token": "usE3",
+     "texture": "textures/appleskin/saturation_3",
+     "offset": [
+      40,
+      0
+     ]
+    }
+   },
+   {
+    "pE0@appleskin.icon_flash": {
+     "$token": "upE0",
+     "texture": "textures/appleskin/saturation_0",
+     "offset": [
+      40,
+      0
+     ],
+     "layer": 5
+    }
+   },
+   {
+    "pE1@appleskin.icon_flash": {
+     "$token": "upE1",
+     "texture": "textures/appleskin/saturation_1",
+     "offset": [
+      40,
+      0
+     ],
+     "layer": 5
+    }
+   },
+   {
+    "pE2@appleskin.icon_flash": {
+     "$token": "upE2",
+     "texture": "textures/appleskin/saturation_2",
+     "offset": [
+      40,
+      0
+     ],
+     "layer": 5
+    }
+   },
+   {
+    "pE3@appleskin.icon_flash": {
+     "$token": "upE3",
+     "texture": "textures/appleskin/saturation_3",
+     "offset": [
+      40,
+      0
+     ],
+     "layer": 5
+    }
+   },
+   {
+    "fE0@appleskin.icon_flash": {
+     "$token": "ufE0",
+     "texture": "textures/ui/hunger_half",
+     "offset": [
+      40,
+      0
+     ],
+     "layer": 2
+    }
+   },
+   {
+    "rE0@appleskin.icon_flash": {
+     "$token": "urE0",
+     "texture": "textures/ui/hunger_effect_half",
+     "offset": [
+      40,
+      0
+     ],
+     "layer": 2
+    }
+   },
+   {
+    "fE1@appleskin.icon_flash": {
+     "$token": "ufE1",
+     "texture": "textures/ui/hunger_full",
+     "offset": [
+      40,
+      0
+     ],
+     "layer": 2
+    }
+   },
+   {
+    "rE1@appleskin.icon_flash": {
+     "$token": "urE1",
+     "texture": "textures/ui/hunger_effect_full",
+     "offset": [
+      40,
+      0
+     ],
+     "layer": 2
+    }
+   },
+   {
+    "sF0@appleskin.icon": {
+     "$token": "usF0",
+     "texture": "textures/appleskin/saturation_0",
+     "offset": [
+      32,
+      0
+     ]
+    }
+   },
+   {
+    "sF1@appleskin.icon": {
+     "$token": "usF1",
+     "texture": "textures/appleskin/saturation_1",
+     "offset": [
+      32,
+      0
+     ]
+    }
+   },
+   {
+    "sF2@appleskin.icon": {
+     "$token": "usF2",
+     "texture": "textures/appleskin/saturation_2",
+     "offset": [
+      32,
+      0
+     ]
+    }
+   },
+   {
+    "sF3@appleskin.icon": {
+     "$token": "usF3",
+     "texture": "textures/appleskin/saturation_3",
+     "offset": [
+      32,
+      0
+     ]
+    }
+   },
+   {
+    "pF0@appleskin.icon_flash": {
+     "$token": "upF0",
+     "texture": "textures/appleskin/saturation_0",
+     "offset": [
+      32,
+      0
+     ],
+     "layer": 5
+    }
+   },
+   {
+    "pF1@appleskin.icon_flash": {
+     "$token": "upF1",
+     "texture": "textures/appleskin/saturation_1",
+     "offset": [
+      32,
+      0
+     ],
+     "layer": 5
+    }
+   },
+   {
+    "pF2@appleskin.icon_flash": {
+     "$token": "upF2",
+     "texture": "textures/appleskin/saturation_2",
+     "offset": [
+      32,
+      0
+     ],
+     "layer": 5
+    }
+   },
+   {
+    "pF3@appleskin.icon_flash": {
+     "$token": "upF3",
+     "texture": "textures/appleskin/saturation_3",
+     "offset": [
+      32,
+      0
+     ],
+     "layer": 5
+    }
+   },
+   {
+    "fF0@appleskin.icon_flash": {
+     "$token": "ufF0",
+     "texture": "textures/ui/hunger_half",
+     "offset": [
+      32,
+      0
+     ],
+     "layer": 2
+    }
+   },
+   {
+    "rF0@appleskin.icon_flash": {
+     "$token": "urF0",
+     "texture": "textures/ui/hunger_effect_half",
+     "offset": [
+      32,
+      0
+     ],
+     "layer": 2
+    }
+   },
+   {
+    "fF1@appleskin.icon_flash": {
+     "$token": "ufF1",
+     "texture": "textures/ui/hunger_full",
+     "offset": [
+      32,
+      0
+     ],
+     "layer": 2
+    }
+   },
+   {
+    "rF1@appleskin.icon_flash": {
+     "$token": "urF1",
+     "texture": "textures/ui/hunger_effect_full",
+     "offset": [
+      32,
+      0
+     ],
+     "layer": 2
+    }
+   },
+   {
+    "sG0@appleskin.icon": {
+     "$token": "usG0",
+     "texture": "textures/appleskin/saturation_0",
+     "offset": [
+      24,
+      0
+     ]
+    }
+   },
+   {
+    "sG1@appleskin.icon": {
+     "$token": "usG1",
+     "texture": "textures/appleskin/saturation_1",
+     "offset": [
+      24,
+      0
+     ]
+    }
+   },
+   {
+    "sG2@appleskin.icon": {
+     "$token": "usG2",
+     "texture": "textures/appleskin/saturation_2",
+     "offset": [
+      24,
+      0
+     ]
+    }
+   },
+   {
+    "sG3@appleskin.icon": {
+     "$token": "usG3",
+     "texture": "textures/appleskin/saturation_3",
+     "offset": [
+      24,
+      0
+     ]
+    }
+   },
+   {
+    "pG0@appleskin.icon_flash": {
+     "$token": "upG0",
+     "texture": "textures/appleskin/saturation_0",
+     "offset": [
+      24,
+      0
+     ],
+     "layer": 5
+    }
+   },
+   {
+    "pG1@appleskin.icon_flash": {
+     "$token": "upG1",
+     "texture": "textures/appleskin/saturation_1",
+     "offset": [
+      24,
+      0
+     ],
+     "layer": 5
+    }
+   },
+   {
+    "pG2@appleskin.icon_flash": {
+     "$token": "upG2",
+     "texture": "textures/appleskin/saturation_2",
+     "offset": [
+      24,
+      0
+     ],
+     "layer": 5
+    }
+   },
+   {
+    "pG3@appleskin.icon_flash": {
+     "$token": "upG3",
+     "texture": "textures/appleskin/saturation_3",
+     "offset": [
+      24,
+      0
+     ],
+     "layer": 5
+    }
+   },
+   {
+    "fG0@appleskin.icon_flash": {
+     "$token": "ufG0",
+     "texture": "textures/ui/hunger_half",
+     "offset": [
+      24,
+      0
+     ],
+     "layer": 2
+    }
+   },
+   {
+    "rG0@appleskin.icon_flash": {
+     "$token": "urG0",
+     "texture": "textures/ui/hunger_effect_half",
+     "offset": [
+      24,
+      0
+     ],
+     "layer": 2
+    }
+   },
+   {
+    "fG1@appleskin.icon_flash": {
+     "$token": "ufG1",
+     "texture": "textures/ui/hunger_full",
+     "offset": [
+      24,
+      0
+     ],
+     "layer": 2
+    }
+   },
+   {
+    "rG1@appleskin.icon_flash": {
+     "$token": "urG1",
+     "texture": "textures/ui/hunger_effect_full",
+     "offset": [
+      24,
+      0
+     ],
+     "layer": 2
+    }
+   },
+   {
+    "sH0@appleskin.icon": {
+     "$token": "usH0",
+     "texture": "textures/appleskin/saturation_0",
+     "offset": [
+      16,
+      0
+     ]
+    }
+   },
+   {
+    "sH1@appleskin.icon": {
+     "$token": "usH1",
+     "texture": "textures/appleskin/saturation_1",
+     "offset": [
+      16,
+      0
+     ]
+    }
+   },
+   {
+    "sH2@appleskin.icon": {
+     "$token": "usH2",
+     "texture": "textures/appleskin/saturation_2",
+     "offset": [
+      16,
+      0
+     ]
+    }
+   },
+   {
+    "sH3@appleskin.icon": {
+     "$token": "usH3",
+     "texture": "textures/appleskin/saturation_3",
+     "offset": [
+      16,
+      0
+     ]
+    }
+   },
+   {
+    "pH0@appleskin.icon_flash": {
+     "$token": "upH0",
+     "texture": "textures/appleskin/saturation_0",
+     "offset": [
+      16,
+      0
+     ],
+     "layer": 5
+    }
+   },
+   {
+    "pH1@appleskin.icon_flash": {
+     "$token": "upH1",
+     "texture": "textures/appleskin/saturation_1",
+     "offset": [
+      16,
+      0
+     ],
+     "layer": 5
+    }
+   },
+   {
+    "pH2@appleskin.icon_flash": {
+     "$token": "upH2",
+     "texture": "textures/appleskin/saturation_2",
+     "offset": [
+      16,
+      0
+     ],
+     "layer": 5
+    }
+   },
+   {
+    "pH3@appleskin.icon_flash": {
+     "$token": "upH3",
+     "texture": "textures/appleskin/saturation_3",
+     "offset": [
+      16,
+      0
+     ],
+     "layer": 5
+    }
+   },
+   {
+    "fH0@appleskin.icon_flash": {
+     "$token": "ufH0",
+     "texture": "textures/ui/hunger_half",
+     "offset": [
+      16,
+      0
+     ],
+     "layer": 2
+    }
+   },
+   {
+    "rH0@appleskin.icon_flash": {
+     "$token": "urH0",
+     "texture": "textures/ui/hunger_effect_half",
+     "offset": [
+      16,
+      0
+     ],
+     "layer": 2
+    }
+   },
+   {
+    "fH1@appleskin.icon_flash": {
+     "$token": "ufH1",
+     "texture": "textures/ui/hunger_full",
+     "offset": [
+      16,
+      0
+     ],
+     "layer": 2
+    }
+   },
+   {
+    "rH1@appleskin.icon_flash": {
+     "$token": "urH1",
+     "texture": "textures/ui/hunger_effect_full",
+     "offset": [
+      16,
+      0
+     ],
+     "layer": 2
+    }
+   },
+   {
+    "sI0@appleskin.icon": {
+     "$token": "usI0",
+     "texture": "textures/appleskin/saturation_0",
+     "offset": [
+      8,
+      0
+     ]
+    }
+   },
+   {
+    "sI1@appleskin.icon": {
+     "$token": "usI1",
+     "texture": "textures/appleskin/saturation_1",
+     "offset": [
+      8,
+      0
+     ]
+    }
+   },
+   {
+    "sI2@appleskin.icon": {
+     "$token": "usI2",
+     "texture": "textures/appleskin/saturation_2",
+     "offset": [
+      8,
+      0
+     ]
+    }
+   },
+   {
+    "sI3@appleskin.icon": {
+     "$token": "usI3",
+     "texture": "textures/appleskin/saturation_3",
+     "offset": [
+      8,
+      0
+     ]
+    }
+   },
+   {
+    "pI0@appleskin.icon_flash": {
+     "$token": "upI0",
+     "texture": "textures/appleskin/saturation_0",
+     "offset": [
+      8,
+      0
+     ],
+     "layer": 5
+    }
+   },
+   {
+    "pI1@appleskin.icon_flash": {
+     "$token": "upI1",
+     "texture": "textures/appleskin/saturation_1",
+     "offset": [
+      8,
+      0
+     ],
+     "layer": 5
+    }
+   },
+   {
+    "pI2@appleskin.icon_flash": {
+     "$token": "upI2",
+     "texture": "textures/appleskin/saturation_2",
+     "offset": [
+      8,
+      0
+     ],
+     "layer": 5
+    }
+   },
+   {
+    "pI3@appleskin.icon_flash": {
+     "$token": "upI3",
+     "texture": "textures/appleskin/saturation_3",
+     "offset": [
+      8,
+      0
+     ],
+     "layer": 5
+    }
+   },
+   {
+    "fI0@appleskin.icon_flash": {
+     "$token": "ufI0",
+     "texture": "textures/ui/hunger_half",
+     "offset": [
+      8,
+      0
+     ],
+     "layer": 2
+    }
+   },
+   {
+    "rI0@appleskin.icon_flash": {
+     "$token": "urI0",
+     "texture": "textures/ui/hunger_effect_half",
+     "offset": [
+      8,
+      0
+     ],
+     "layer": 2
+    }
+   },
+   {
+    "fI1@appleskin.icon_flash": {
+     "$token": "ufI1",
+     "texture": "textures/ui/hunger_full",
+     "offset": [
+      8,
+      0
+     ],
+     "layer": 2
+    }
+   },
+   {
+    "rI1@appleskin.icon_flash": {
+     "$token": "urI1",
+     "texture": "textures/ui/hunger_effect_full",
+     "offset": [
+      8,
+      0
+     ],
+     "layer": 2
+    }
+   },
+   {
+    "sJ0@appleskin.icon": {
+     "$token": "usJ0",
+     "texture": "textures/appleskin/saturation_0",
+     "offset": [
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "sJ1@appleskin.icon": {
+     "$token": "usJ1",
+     "texture": "textures/appleskin/saturation_1",
+     "offset": [
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "sJ2@appleskin.icon": {
+     "$token": "usJ2",
+     "texture": "textures/appleskin/saturation_2",
+     "offset": [
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "sJ3@appleskin.icon": {
+     "$token": "usJ3",
+     "texture": "textures/appleskin/saturation_3",
+     "offset": [
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "pJ0@appleskin.icon_flash": {
+     "$token": "upJ0",
+     "texture": "textures/appleskin/saturation_0",
+     "offset": [
+      0,
+      0
+     ],
+     "layer": 5
+    }
+   },
+   {
+    "pJ1@appleskin.icon_flash": {
+     "$token": "upJ1",
+     "texture": "textures/appleskin/saturation_1",
+     "offset": [
+      0,
+      0
+     ],
+     "layer": 5
+    }
+   },
+   {
+    "pJ2@appleskin.icon_flash": {
+     "$token": "upJ2",
+     "texture": "textures/appleskin/saturation_2",
+     "offset": [
+      0,
+      0
+     ],
+     "layer": 5
+    }
+   },
+   {
+    "pJ3@appleskin.icon_flash": {
+     "$token": "upJ3",
+     "texture": "textures/appleskin/saturation_3",
+     "offset": [
+      0,
+      0
+     ],
+     "layer": 5
+    }
+   },
+   {
+    "fJ0@appleskin.icon_flash": {
+     "$token": "ufJ0",
+     "texture": "textures/ui/hunger_half",
+     "offset": [
+      0,
+      0
+     ],
+     "layer": 2
+    }
+   },
+   {
+    "rJ0@appleskin.icon_flash": {
+     "$token": "urJ0",
+     "texture": "textures/ui/hunger_effect_half",
+     "offset": [
+      0,
+      0
+     ],
+     "layer": 2
+    }
+   },
+   {
+    "fJ1@appleskin.icon_flash": {
+     "$token": "ufJ1",
+     "texture": "textures/ui/hunger_full",
+     "offset": [
+      0,
+      0
+     ],
+     "layer": 2
+    }
+   },
+   {
+    "rJ1@appleskin.icon_flash": {
+     "$token": "urJ1",
+     "texture": "textures/ui/hunger_effect_full",
+     "offset": [
+      0,
+      0
+     ],
+     "layer": 2
+    }
+   }
+  ]
+ }
+}
