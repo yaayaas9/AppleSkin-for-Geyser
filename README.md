@@ -2,6 +2,10 @@
 
 Shows Bedrock players saturation, exhaustion and what held food would restore, like the Java mod AppleSkin. Based on [AppleSkin](https://github.com/squeek502/AppleSkin) by squeek502, which is in the public domain (Unlicense).
 
+![Holding a steak shows how much hunger and saturation it gives, with saturation as a gold outline on the hunger bar](screenshots/food-info.png)
+
+![The steak popup in daylight](screenshots/food-info-day.png)
+
 ## Install
 
 1. Put the jar from [Releases](../../releases) into the server's `mods` folder, next to Fabric API and Geyser-Fabric.
